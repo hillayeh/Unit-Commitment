@@ -1,0 +1,27 @@
+dill==0.3.7
+
+cvxpy==1.4.0
+osqp==0.6.3
+# PySCIPOpt==4.3.0  # Microsoft Visual C++ 14.0 or greater is required.
+numpy==1.26.0
+pandas==2.1.0
+openpyxl==3.1.2
+
+matpower==7.1.0.2.1.6
+matpowercaseframes==1.0.6
+
+oct2py>=5.6.0
+
+itables==1.5.4
+matplotlib==3.8.0
+jinja2==3.1.2
+scipy==1.11.2
+
+pytest==7.4.2
+pytest-cov==4.1.0
+pytest-xdist==3.3.1
+
+pre-commit==3.4.0
+autopep8==2.0.4
+nbmake==1.4.3
+ruff==0.1.15
